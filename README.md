@@ -44,9 +44,9 @@ tracker, AI-scored Minecraft plugins, interactive web demos.
 ## Recent activity
 
 <!-- WORKLOG:START -->
+- **2026-11-30**: Published a dashboard calendar update that compresses empty hours across the week; gaps expand on click.
 - **2026-11-25**: Updated the trial-lesson card on itsfedor.cc and verified the live page and trial-slot API.
 - **2026-11-18**: Published the Edvibe Agent Kit landing page at itsfedor.cc/edvibe-agent — a real agent demo, an eight-exercise test lesson, stated limits and a $4.49 planned price.
-- **2026-11-14**: Built episode six of The Good Doctor A2+ lesson series — seven quote-backed exercises, six verified episode stills at 1280×720.
 <!-- WORKLOG:END -->
 
 _Appended by a scheduled agent when there's real work to log. Full history: [worklog](https://github.com/itsfedor/worklog)._
