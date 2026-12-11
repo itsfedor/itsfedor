@@ -44,9 +44,9 @@ tracker, AI-scored Minecraft plugins, interactive web demos.
 ## Recent activity
 
 <!-- WORKLOG:START -->
+- **2026-12-11**: Added a support link to the public book storefront on itsfedor.cc; verified the live page.
 - **2026-12-01**: Deployed a free trial-lesson referral link on itsfedor.cc; lesson packages remain paid.
 - **2026-11-30**: Published a dashboard calendar update that compresses empty hours across the week; gaps expand on click.
-- **2026-11-25**: Updated the trial-lesson card on itsfedor.cc and verified the live page and trial-slot API.
 <!-- WORKLOG:END -->
 
 _Appended by a scheduled agent when there's real work to log. Full history: [worklog](https://github.com/itsfedor/worklog)._
